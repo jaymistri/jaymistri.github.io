@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loader</title>
+    <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="jay.css">
+</head>
+
+<body>
+    <div class="loader">
+        <div class="loader-content">
+            <h1>Jay</h1>
+
+            <div class="loader-progress">
+                <div class="loader-line"></div>
+            </div>
+
+            <p class="loader-percent">0%</p>
+        </div>  
+    </div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <header class="nav">
+        <a href="#home" class="brand mouse">Jay</a>
+        <nav class="nav-links">
+            <a class="nav-link active" href="#home">Home</a>
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#skills">Skills</a>
+            <a class="nav-link" href="#projects">Projects</a>
+            <a class="nav-link" href="#services">Services</a>
+            <a class="nav-link" href="#experience">Experiencs</a>
+            <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </header>
+    <main>
+        <section id="home" class="hero section-dark section">
+            <div class="hero-grid"></div>
+            <div class="hero-copy">
+                <p class="eyebrow reveal">Hi, I'm</p>
+                <h1 class="hero-title reveal">Jay<br><em>Mistri</em></h1>
+                <p class="hero-role reveal">Web Developer <b>.</b> BCA Student <b>.</b> Gujarat,India</p>
+                <p class="hero-desc reveal">I build clean, responsive and user-friendly websites. Passionate about turning
+                    ideas
+                    into real web experiences.</p>
+                <div class="hero-actions reveal">
+                    <a href="#projects" class="btn btn-light mouse">View My Projects</a>
+                    <a href="#contact" class="btn btn-outline mouse">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="orbit orbit-a"></div>
+                <div class="orbit orbit-b"></div>
+                <div class="portrait-wrap reveal">
+                    <div class="portrait-placeholder">
+                        <div class="image-container">
+                            <img src="Myimage.png" alt="My image">
+                        </div>
+                        <div class="portrait-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section section-light section">
+            <div class="about-grid">
+                <div>
+                    <h2 class="display-title reveal">A little bit<br><i>about me.</i></h2>
+                </div>
+                <div class="about-copy">
+                    <p class="large-copy reveal">I'm Jay, a passionate web developer and BCA student from Gujarat, India. I
+                        love building websites that look good, feel fast and are easy to use.</p>
+                    <p class="reveal">
+                        I'm always curious, always learning, and always trying to become a better version of myself.
+                        My focus is turning what I learn into real projects.
+                    </p>
+                </div>
+            </div>
+            <div class="stats">
+                <div class="stat reveal"><strong>01+</strong><span>Years Learning</span></div>
+                <div class="stat reveal"><strong>05+</strong><span>Projects Built</span></div>
+                <div class="stat reveal"><strong>100%</strong><span>Dedication</span></div>
+            </div>
+        </section>
+
+        <section id="skills" class="section section-dark section-skills">
+            <div class="section-heading">
+                <h2 class="display-title reveal">Technologies <br><i>I work with.</i></h2>
+                <p class="reveal">I'm constantly learning and improving my skills. Here are some of the technologies I use.</p>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card mouse reveal">
+                    <span class="skill-icon">01</span>
+                    <h3>HTML</h3>
+                    <p>Semantic Markup</p>
+                </article>
+                <article class="skill-card mouse reveal">
+                    <span class="skill-icon">02</span>
+                    <h3>CSS</h3>
+                    <p>Modern Styling</p>
+                </article>
+                <article class="skill-card mouse reveal">
+                    <span class="skill-icon">03</span>
+                    <h3>JavaScript</h3>
+                    <p>Interactive Web</p>
+                </article>
+                <article class="skill-card mouse reveal">
+                    <span class="skill-icon">04</span>
+                    <h3>Python</h3>
+                    <p>Scripting & Logic</p>
+                </article>
+                <article class="skill-card mouse reveal">
+                    <span class="skill-icon">05</span>
+                    <h3>Git & GitHub</h3>
+                    <p>Version Control</p>
+                </article>
+                <article class="skill-card mouse reveal">
+                    <span class="skill-icon">06</span>
+                    <h3>MySQL</h3>
+                    <p>Database</p>
+                </article>
+                <article class="skill-card mouse reveal">
+                    <span class="skill-icon">07</span>
+                    <h3>React</h3>
+                    <p>UI/UX Design</p>
+                </article>
+                <article class="skill-card mouse reveal">
+                    <span class="skill-icon">08</span>
+                    <h3>VS Code</h3>
+                    <p>Code Editor</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects" class="section section-light project-section">
+            <div class="section-heading">
+                <h2 class="display-title reveal">Featured<br><i>projects</i></h2>
+                <a href="#" class="text-link mouse reveal">View all projects &#8599;</a>
+            </div>
+            <div class="projects-list">
+                <article class="project reveal">
+                    <div class="project-image project-one"><span>TODO APP</span></div>
+                    <div class="project-meta"><span>01</span><span>HTML / CSS / JS</span></div>
+                    <h3>Todo app <small>&#8599;</small></h3>
+                    <p>A clean productivity app with local storage and smooth interactions.</p>
+                </article>
+                <article class="project reveal">
+                    <div class="project-image project-two"><span>WEATHER</span></div>
+                    <div class="project-meta"><span>02</span><span>API / JAVASCRIPT</span></div>
+                    <h3>Weather App <small>&#8599;</small></h3>
+                    <p>Real-time weather information presented through a minimal interface.</p>
+                </article>
+                <article class="project reveal">
+                    <div class="project-image project-three"><span>PORTFOLIO</span></div>
+                    <div class="project-meta"><span>03</span><span>HTML / CSS / JS</span></div>
+                    <h3>Portfolio Website <small>&#8599;</small></h3>
+                    <p>This interactive portfolio — built to show my skills and progress.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="services" class="section-dark section services-section">
+            <div class="section-heading">
+                <h2 class="display-title reveal">Services <br><i>I offer.</i></h2>
+                <p class="reveal">I help turn ideas into real, functional and beautiful web solutions.</p>
+            </div>
+            <div class="services-grid">
+                <article class="service reveal">
+                    <span>&#8599;</span>
+                    <h3>Web Development</h3>
+                    <p>Responsive and modern websites using clean code and best practices.</p>
+                </article>
+                <article class="service reveal">
+                    <span>&#9671;</span>
+                    <h3>UI/UX Design</h3>
+                    <p>Clean and user-friendly interfaces focused on a better experience.</p>
+                </article>
+                <article class="service reveal">
+                    <span>&#10022;</span>
+                    <h3>Problem Solving</h3>
+                    <p>Finding efficien solution to real-world problems through code.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="experience" class="section section-light experience-section">
+            <h2 class="display-title reveal">Education & <br><i>experience.</i></h2>
+            <div class="timeline">
+                <div class="timeline-item reveal"><span class="timeline-dot"></span><small>EDUCATION</small>
+                    <h3>BCA (Pursuing)</h3>
+                    <p>Sardar Patel College of Administration and Management, Gujarat</p><time>2024 — 2027 (Expected)</time>
+                </div>
+                <div class="timeline-item reveal"><span class="timeline-dot"></span><small>LOCATION</small>
+                    <h3>Gujarat, India</h3>
+                    <p>Learning web development and building projects to strengthen practical skills.</p>
+                </div>
+                <div class="timeline-item reveal"><span class="timeline-dot"></span><small>GOALS</small>
+                    <h3>Become a skilled web developer</h3>
+                    <p>Build meaningful products, get a good job, support my family and keep growing.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-dark contact">
+            <div class="contact-bg"></div>
+            <div class="contact-grid">  
+                <div>
+                    <h2 class="display-title reveal">Let's Build <br><i>Something Great.</i></h2>
+                    <p class="contact-copy reveal">Have a project in mind, a question, or just want to say hi? I'd love to hear from you.</p>
+                    <div class="socials reveal">
+                        <a href="https://www.instagram.com/jay_mistri07/" target="_blank" class="mouse">INSTAGRAM &#8599;</a>
+                        <a href="https://github.com/jaymistri" target="_blank" class="mouse">GITHUB &#8599;</a>
+                        <a href="#" class="mouse">LINKEDIN &#8599;</a>
+                    </div>
+                </div>
+                <form action="post" class="contact-form reveal" id="contactForm">
+                    <label>
+                        Your Name <input type="text" required placeholder="Enter your name" id="name" name="name">
+                    </label>
+                    <label>
+                        Your Email <input type="email" required placeholder="Enter your email" id="email" name="email">
+                    </label>
+                    <label>
+                        Message <textarea type="text" required placeholder="Write your message..." id="message" name="message"></textarea>
+                    </label>
+                    <button class="btn btn-light mouse" type="submit">Send Message <span>&#8594;</span></button>
+                </form>
+            </div>
+            <footer><span>© 2026 Jay Mistri. All rights reserved.</span><span>Designed & built with curiosity.</span></footer>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/ScrollToPlugin.min.js"></script>
+    <script src="jay.js"></script>
+</body>
+</html>
